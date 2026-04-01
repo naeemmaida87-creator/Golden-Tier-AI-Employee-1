@@ -1,0 +1,95 @@
+# Gold Tier AI Employee - Git Ignore Rules
+
+# ─── Credentials and Secrets (NEVER commit these) ──────────────────────────────
+credentials.json
+token.json
+.env
+*.pem
+*.key
+service_account.json
+*_credentials.json
+*_secret.json
+
+# ─── Session Data ───────────────────────────────────────────────────────────────
+whatsapp_session/
+playwright_session/
+browser_data/
+
+# ─── Log Files ──────────────────────────────────────────────────────────────────
+*.log
+Logs/
+logs/
+
+# ─── Python Bytecode ────────────────────────────────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# ─── Python Environments ────────────────────────────────────────────────────────
+venv/
+env/
+.venv/
+.env/
+ENV/
+env.bak/
+venv.bak/
+*.egg-info/
+dist/
+build/
+
+# ─── Task and Business Data (operational, not source code) ───────────────────────
+Needs_Action/
+Done/
+Pending_Approval/
+Approved/
+Rejected/
+Accounting/
+Briefings/
+Invoices/
+Drop_Here/
+Active_Project/
+Plans/
+Social_Media/
+Reports/
+
+# ─── OS Generated Files ──────────────────────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ─── IDE and Editor Files ────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+.spyproject
+.ropeproject
+*.swp
+*.swo
+*~
+
+# ─── Temporary Files ─────────────────────────────────────────────────────────────
+*.tmp
+*.temp
+*.bak
+*.backup
+.cache/
+temp/
+tmp/
+
+# ─── Node.js (if using Playwright Node) ──────────────────────────────────────────
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ─── Playwright ──────────────────────────────────────────────────────────────────
+playwright-report/
+test-results/
